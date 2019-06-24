@@ -16,3 +16,8 @@
 # Algorithm
 
 # Programming
+
+# Technology
+
+### GraphQL
+GraphQL은 API를 위한 쿼리 언어이고 타입 시스템을 사용하는 쿼리를 실행하는 서버 런타임입니다. 특정 데이터베이스나 스토리지 엔진에 종속되지 않습니다. 필요한 데이터만 fetch하기 때문에 overtech, undertetch를 걱정할 필요가 없습니다.
