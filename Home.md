@@ -3,6 +3,12 @@
 
 ## Operating System
 
+### 페이지 교체 알고리즘 (page replacement)
+메모리가 부족하면 현재 할당된 페이지를 새로운 페이지를 할당하기 위해 주기적으로 페이지를 교체하는 알고리즘
+
+#### LRU (Least Recently Used)
+가장 오랫동안 사용하지 않은 것을 제거하는 알고리즘
+
 ## Network
 
 ### CORS
