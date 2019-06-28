@@ -28,3 +28,6 @@ Supervised learning problems are categorized into "regression" and "classificati
 
 비지도학습은 예측 결과를 바탕으로 어떤 피드백도 없습니다.
 
+### 예시1
+클러스터링(Clustering): 백만개의 다른 유전자 컬렉션, 수명, 위치, 역할 기타 등등 과 같은 변수들의 관계되거나 비슷한 그룹으ㅡㄹ 자동으로 찾아냅니다. 
+논클러스터링(Non-clustering): 칵테일 파티 알고리즘 카오틱 환경에서 구조를 찾을 수 있습니다.
